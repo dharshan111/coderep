@@ -150,9 +150,13 @@ a:hover{
 }
 .ar2-img{
     background-color: white;
-    width: 20px;
+    width: 24px;
     border-radius: 40px;
-    padding: 10px;    
+    padding: 8px;    
+}
+.fir-arrow{
+    width: 20px;
+
 }
 .center-img{
     display: flex;
@@ -581,9 +585,9 @@ a:hover{
 }
 .a1{
     background-color: lawngreen;
-    width: 20px;
+    width: 25px;
     padding: 10px;
-    border-radius: 20px;
+    border-radius: 35px;
 }
 
 .box3{
@@ -2049,7 +2053,9 @@ span i{
     justify-content: center;
     align-items: center;
 }
-
+.png{
+    width: 576px;
+}
 .subscribe p{
     padding: 40px;
     font-weight: bolder;
