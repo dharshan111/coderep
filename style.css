@@ -2212,7 +2212,11 @@ span i{
 @media(max-width:600px){
     .topnav{
         display: none;
-    }       
+    }     
+    .fi-section {
+    background: linear-gradient(135deg, #ced9e7, #678da7);
+    height: 120vh;
+    }
 }
 
 @media (max-width:600px) {
